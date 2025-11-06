@@ -97,4 +97,3 @@ GET /api/v1/votes/condorcet/result?city=<str>&date=<YYYY-MM-DD>
 
 # ✅ Tests
 pytest
-pytest --cov=app --cov-report=term-missing
