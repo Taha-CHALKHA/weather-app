@@ -1,0 +1,24 @@
+[
+  {
+    "code": "paris-004",
+    "title": "Champ-de-Mars – Spectacle lumineux de la tour Eiffel",
+    "category": "Balade",
+    "description": "Vue extérieure sur l'illumination horaire de la tour Eiffel.",
+    "location": "Champ-de-Mars",
+    "arrondissement": "7e",
+    "price_eur": 0,
+    "when": "Tous les soirs",
+    "source_url": "https://www.paris.fr/"
+  },
+  {
+    "code": "paris-011",
+    "title": "Petit Palais – Collections permanentes",
+    "category": "Culture",
+    "description": "Collections permanentes gratuites et jardin intérieur.",
+    "location": "Avenue Winston Churchill",
+    "arrondissement": "8e",
+    "price_eur": 0,
+    "when": "Toute l'année",
+    "source_url": "https://www.paris.fr/"
+  }
+]
